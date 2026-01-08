@@ -1,0 +1,8 @@
+
+{
+  "name":"Kentiq AI Bot from DGSL Bank",
+  "description": "A high-fidelity banking chatbot with AI-powered intent detection, money transfer workflows, and cheque image validation using Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

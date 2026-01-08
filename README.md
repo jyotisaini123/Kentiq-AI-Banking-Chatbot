@@ -1,5 +1,5 @@
 
-# ABC Bank Smart Assistant
+# Kentiq AI Banking Chatbot
 
 A sophisticated, AI-powered banking chatbot built with React and the Gemini API.
 
